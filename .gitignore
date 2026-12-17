@@ -1,12 +1,10 @@
 node_modules/
-.env
 backend/.env
 frontend/.env
 dist/
 *.local
 
 # IDE / editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -24,3 +22,4 @@ npm-debug.log*
 .kiro/
 
 # Docker
+config.bat
